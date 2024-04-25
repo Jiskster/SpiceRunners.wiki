@@ -9,7 +9,7 @@ A function is bound to a hook by calling the `PTSR_AddHook` function:
     PTSR_AddHook("onlap", my_onlap_hook_handler)
     
     --An inline function hooked
-    PTSR_AddHook("pfthink", function()
+    PTSR_AddHook("onlap", function()
         --do things
     end)
 
