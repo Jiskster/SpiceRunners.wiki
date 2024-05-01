@@ -35,7 +35,7 @@ _Function format:_ `function(mobj_t lapper)`
 
 _Function return value:_ Boolean (override default behavior?)
 
-Executes when player mobj `lapper` attempts to start a new lap with `ptsr_forcelap` on. If the function returns `true`, the default lapping behavior is overridden; otherwise, it will be performed after executing the function.
+Executes when player mobj `lapper` attempts to start a new lap. If the function returns `true`, the default lapping behavior is overridden; otherwise, it will be performed after executing the function.
 
 ## onbonus
 _Hook format:_ `PTSR_AddHook("onbonus", functionname)`
